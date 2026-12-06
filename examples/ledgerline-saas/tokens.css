@@ -1,0 +1,73 @@
+/* Ledgerline design tokens.
+   Blue-grey document system, shared with the product shell.
+   Frozen at Phase 5 of the workflow. Changes require a decision-log entry. */
+
+:root {
+  /* Color: paper, ink, slate. One action blue. Status colors stay in tables. */
+  --ll-paper: #F7F9FA;
+  --ll-panel: #FFFFFF;
+  --ll-ink: #1B2634;
+  --ll-slate: #54677A;
+  --ll-slate-soft: #8496A8;
+  --ll-line: #D9E1E8;
+  --ll-line-strong: #B9C7D3;
+  --ll-action: #2E5A88;
+  --ll-action-deep: #22486E;
+  --ll-matched: #2E7D4F;
+  --ll-exception: #9C6A10;
+  --ll-error: #B3261E;
+  --ll-focus: #2E5A88;
+
+  /* Type: one grotesque for prose, one mono for every figure */
+  --ll-font-text: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --ll-font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  --ll-size-base: 1rem;
+  --ll-scale: 1.2;
+  --ll-size-small: 0.8125rem;
+  --ll-size-label: 0.75rem;
+  --ll-size-lede: 1.1875rem;
+  --ll-size-h3: 1.25rem;
+  --ll-size-h2: 1.75rem;
+  --ll-size-display: 2.5rem;
+  --ll-leading-body: 1.6;
+  --ll-leading-tight: 1.2;
+  --ll-measure: 68ch;
+
+  /* Space: 4px base, regular as a posting schedule */
+  --ll-space-1: 0.25rem;
+  --ll-space-2: 0.5rem;
+  --ll-space-3: 0.75rem;
+  --ll-space-4: 1rem;
+  --ll-space-6: 1.5rem;
+  --ll-space-8: 2rem;
+  --ll-space-12: 3rem;
+  --ll-space-16: 4rem;
+  --ll-space-24: 6rem;
+
+  /* Layout */
+  --ll-container: 76rem;
+  --ll-gutter: clamp(1.25rem, 4vw, 2.5rem);
+
+  /* Radius and rules: small, consistent, no pills except status chips */
+  --ll-radius-button: 4px;
+  --ll-radius-panel: 6px;
+  --ll-radius-chip: 999px;
+  --ll-rule: 1px solid var(--ll-line);
+  --ll-shadow-header: 0 1px 0 var(--ll-line);
+
+  /* Tables: the design element, so they get real tokens */
+  --ll-table-font-size: 0.875rem;
+  --ll-table-cell-y: 0.55rem;
+  --ll-table-cell-x: 0.85rem;
+  --ll-table-head-bg: #EEF2F5;
+
+  /* Motion: state changes only */
+  --ll-ease: ease-out;
+  --ll-duration: 150ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ll-duration: 0ms;
+  }
+}

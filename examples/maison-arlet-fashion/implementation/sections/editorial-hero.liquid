@@ -1,0 +1,53 @@
+<section class="hero">
+  {%- if section.settings.image != blank -%}
+    <div class="hero-media">
+      {%- assign hero_alt = section.settings.image.alt | default: section.settings.heading -%}
+      {{
+        section.settings.image
+        | image_url: width: 2400
+        | image_tag: loading: 'eager', alt: hero_alt
+      }}
+    </div>
+  {%- endif -%}
+  <div class="hero-text">
+    <p class="label">{{ section.settings.kicker }}</p>
+    <h1>{{ section.settings.heading }}</h1>
+    <a class="hero-link" href="#collection-index">{{ section.settings.link_label }}</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Photograph, full length, daylight"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Small line above",
+      "default": "Autumn and Winter"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "The one sentence",
+      "default": "Twelve pieces, made to order in Paris."
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "Link to the index",
+      "default": "See the twelve pieces"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Editorial hero"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forno Vivo: Bakery and Trattoria, 812 Christian Street, Philadelphia</title>
+<meta name="description" content="Forno Vivo is a bakery and trattoria in the Italian Market, Philadelphia. Bread from 7 in the morning, dinner from 5:30. See today's bake.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="dateline">
+  <div class="wrap">
+    <span><span class="stamp">Today:</span> <span data-dateline>this morning</span></span>
+    <span class="where">812 Christian Street, Italian Market, Philadelphia</span>
+    <span>Bakery from 7:00 &middot; Trattoria from 5:30</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="rule-top"></div>
+    <p class="wordmark"><a href="index.html">Forno Vivo</a></p>
+    <p class="tagline">Bakery and trattoria. One oven, lit at 5:30 every morning but Monday.</p>
+    <div class="rule-double"></div>
+  </div>
+</header>
+
+<nav class="mainnav" data-nav aria-label="Main">
+  <div class="wrap">
+    <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <ul id="nav-list">
+      <li><a href="index.html" aria-current="page">Today</a></li>
+      <li><a href="menu.html">The Menu</a></li>
+      <li><a href="#oven">The Oven</a></li>
+      <li><a href="#preorder">Bread Orders</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn reserve" href="tel:+12155550147">Reserve: (215) 555-0147</a>
+  </div>
+</nav>
+
+<main>
+  <!-- The lead story: today's bake, set like a front page index. -->
+  <section class="hero wrap" aria-labelledby="bake-heading">
+    <div>
+      <p class="label kicker">From the oven this morning</p>
+      <h2 id="bake-heading">Baked at 5:30. Listed by name. Gone by close.</h2>
+      <p class="standfirst">The first bake comes out at 6:40 and the counter opens at 7. What is on this list is what is on the wooden shelves. When a loaf sells out, we mark it here and we do not bake a substitute.</p>
+      <ul class="bakelist">
+        <li>
+          <span class="name">Pane della Casa</span>
+          <span class="price">$7</span>
+          <span class="note">Our sourdough. Three days of levain, baked dark, the way Marta's father insisted.</span>
+        </li>
+        <li class="gone">
+          <span class="name">Focaccia al Rosmarino <span class="gone-mark">Gone by 9:15</span></span>
+          <span class="price">$6</span>
+          <span class="note">Rosemary from the pot by the door, olive oil, coarse salt. Back tomorrow.</span>
+        </li>
+        <li>
+          <span class="name">Ciabatta</span>
+          <span class="price">$5</span>
+          <span class="note">Wet dough, big holes, flour everywhere. For sandwiches and for tearing.</span>
+        </li>
+        <li>
+          <span class="name">Cornetti</span>
+          <span class="price">$4.50</span>
+          <span class="note">Italian croissants, plain or filled with apricot jam. Forty a day, no more.</span>
+        </li>
+        <li>
+          <span class="name">Torta della Nonna</span>
+          <span class="price">$6 a slice</span>
+          <span class="note">Lemon custard, pine nuts, short crust. Whole cakes to order, two days ahead.</span>
+        </li>
+        <li>
+          <span class="name">Pizza al Taglio</span>
+          <span class="price">$5.50</span>
+          <span class="note">From 11:30. Tomato and mozzarella, or potato and rosemary. Sold by the cut, weighed.</span>
+        </li>
+      </ul>
+      <p class="bake-note">Second bake at 11 for the lunch trays. Day-old bread is half price after 4 and makes the best panzanella in the neighborhood, though we would say that.</p>
+    </div>
+    <figure>
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1200&auto=format&fit=crop" alt="Loaves of dark-crusted bread cooling on a wooden counter at Forno Vivo" loading="lazy">
+      </div>
+      <figcaption>The morning bake on the counter by the window, where it has cooled every day since 2011.</figcaption>
+    </figure>
+  </section>
+
+  <!-- The day, in order. JavaScript marks where we are in it. -->
+  <section class="dayband" aria-labelledby="day-heading">
+    <div class="wrap">
+      <h2 id="day-heading">The day at Forno Vivo</h2>
+      <ul class="daylist">
+        <li data-from="5" data-to="7">
+          <span class="time">5:30</span> The oven is lit and the first dough is shaped. <span class="now-mark">Happening now</span>
+        </li>
+        <li data-from="7" data-to="11">
+          <span class="time">7:00</span> Counter opens. Coffee, cornetti, the first loaves still warm. <span class="now-mark">Happening now</span>
+        </li>
+        <li data-from="11" data-to="17">
+          <span class="time">11:30</span> Pizza al taglio and the lunch trays. Second bake at 11. <span class="now-mark">Happening now</span>
+        </li>
+        <li data-from="17" data-to="22">
+          <span class="time">5:30 PM</span> The trattoria opens. Thirty-four seats, two seatings on weekends. <span class="now-mark">Happening now</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- One photographic pause, borrowed from the Via Carota worksheet. -->
+  <section class="tonight" aria-labelledby="tonight-heading">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop" alt="The Forno Vivo dining room at night, tables set under low warm light" loading="lazy">
+    <div class="panel">
+      <p class="label">Tonight from 5:30</p>
+      <h2 id="tonight-heading">Thirty-four seats. Twelve pastas a week. No thirteenth.</h2>
+      <p>Enzo makes the pasta every afternoon and the menu stops where the good ingredients stop. Tonight there is tagliatelle with the last of the porcini, and a whole branzino if the fish market was kind this morning.</p>
+      <a class="btn" href="menu.html">Read the menu</a>
+    </div>
+  </section>
+
+  <!-- The oven -->
+  <section class="story wrap" id="oven" aria-labelledby="oven-heading">
+    <div class="cols">
+      <div>
+        <h2 id="oven-heading">The oven was built in the room, brick by brick, in the spring of 2011.</h2>
+        <p>A Neapolitan builder named Salvatore Anzalone spent six weeks in what was then an empty shop, laying refractory brick over a sand mold while Marta and Enzo made sandwiches for him at lunch. The oven has been lit almost every morning since. It burns oak and olive wood, it holds its heat overnight, and it decides the schedule of this business more than any person does.</p>
+        <p><strong>Bread first, because bread is why we are here.</strong> The trattoria exists because a bakery with an oven this size had evenings to fill and a cook in the family. That order of things has not changed in fifteen years, and the menu is written so you can tell.</p>
+      </div>
+      <ul class="facts" aria-label="Facts about the oven and the house">
+        <li><span class="k">Oven built</span><span class="v">2011, on site</span></li>
+        <li><span class="k">Fuel</span><span class="v">Oak and olive wood</span></li>
+        <li><span class="k">Deck temperature</span><span class="v">About 480&deg;F for bread</span></li>
+        <li><span class="k">Loaves on a Saturday</span><span class="v">Roughly 220</span></li>
+        <li><span class="k">Seats at dinner</span><span class="v">34</span></li>
+        <li><span class="k">Days closed</span><span class="v">Mondays, and Christmas week</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Bread orders -->
+  <section class="preorder wrap" id="preorder" aria-labelledby="preorder-heading">
+    <div class="cols">
+      <div>
+        <h2 id="preorder-heading">Order bread for Saturday before it sells out.</h2>
+        <p class="intro">Saturday's bake is usually gone by 11. Send this form by Friday at 6 PM and we will hold your loaves at the counter until noon. We call to confirm every order. If we cannot reach you, the bread goes back on the shelf at noon, because someone in line wants it.</p>
+      </div>
+      <form data-preorder novalidate>
+        <div class="two">
+          <div class="field" data-field>
+            <label for="po-name">Your name</label>
+            <input id="po-name" name="name" type="text" autocomplete="name" required>
+            <p class="error">Tell us the name to write on the bag.</p>
+          </div>
+          <div class="field" data-field>
+            <label for="po-phone">Phone</label>
+            <input id="po-phone" name="phone" type="tel" autocomplete="tel" required>
+            <p class="error">We need a number we can actually reach on Friday.</p>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field" data-field>
+            <label for="po-loaf">Bread</label>
+            <select id="po-loaf" name="loaf" required>
+              <option value="">Choose a bread</option>
+              <option>Pane della Casa, sourdough, $7</option>
+              <option>Focaccia al Rosmarino, $6</option>
+              <option>Ciabatta, $5</option>
+              <option>Whole Torta della Nonna, $38</option>
+            </select>
+            <p class="error">Choose the bread you want held.</p>
+          </div>
+          <div class="field" data-field>
+            <label for="po-qty">How many</label>
+            <select id="po-qty" name="qty" required>
+              <option value="">Choose a quantity</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4 (the Saturday limit)</option>
+            </select>
+            <p class="error">Four is the Saturday limit, so the shelf is not empty by 8.</p>
+          </div>
+        </div>
+        <button class="btn reserve" type="submit">Send the order</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Visit -->
+  <section class="visit wrap" id="visit" aria-labelledby="visit-heading">
+    <div class="cols">
+      <div>
+        <h2 id="visit-heading">Hours</h2>
+        <table class="hours" data-hours>
+          <tr data-day="1"><th>Monday</th><td>Closed. The oven rests.</td></tr>
+          <tr data-day="2"><th>Tuesday</th><td>7:00 AM to 10:00 PM</td></tr>
+          <tr data-day="3"><th>Wednesday</th><td>7:00 AM to 10:00 PM</td></tr>
+          <tr data-day="4"><th>Thursday</th><td>7:00 AM to 10:00 PM</td></tr>
+          <tr data-day="5"><th>Friday</th><td>7:00 AM to 11:00 PM</td></tr>
+          <tr data-day="6"><th>Saturday</th><td>7:00 AM to 11:00 PM</td></tr>
+          <tr data-day="0"><th>Sunday</th><td>8:00 AM to 3:00 PM, bakery only</td></tr>
+        </table>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <address>
+          Forno Vivo<br>
+          812 Christian Street<br>
+          Philadelphia, PA 19147<br>
+          (215) 555-0147
+        </address>
+        <p class="fine">Two blocks south of the Italian Market's main strip. The 47 bus stops on the corner. Street parking on Christian is tight after 6; the lot on 9th is honest about its prices and we are not affiliated, just grateful. The dining room is step-free from the Christian Street door.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="name">Forno Vivo</p>
+      <p>Bakery and trattoria. Bread from 7 in the morning, dinner from 5:30, closed Mondays while the oven rests.</p>
+    </div>
+    <ul>
+      <li><a href="menu.html">The Menu</a></li>
+      <li><a href="#oven">The Oven</a></li>
+      <li><a href="#preorder">Bread Orders</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <ul>
+      <li>812 Christian Street</li>
+      <li>Philadelphia, PA 19147</li>
+      <li><a href="tel:+12155550147">(215) 555-0147</a></li>
+    </ul>
+    <div class="colophon">
+      <span>&copy; <span data-year>2026</span> Forno Vivo. Set in Fraunces and Libre Franklin.</span>
+      <span>Baked, not generated.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-block">
+      <p class="footer-name">Maison Arlet</p>
+      <p>
+        14 Rue de Turenne<br>
+        75003 Paris<br>
+        By appointment, Tuesday to Saturday
+      </p>
+    </div>
+    <div class="footer-block">
+      <p class="footer-label">The house</p>
+      <ul>
+        {%- for link in linklists.footer.links -%}
+          <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </div>
+    <div class="footer-block">
+      <p class="footer-label">Ordering</p>
+      <p>
+        Every garment is made to order. The deposit is one half at order,
+        the balance before delivery. Delivery times are stated on each
+        garment's page and are part of the order.
+      </p>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; {{ 'now' | date: '%Y' }} Maison Arlet, Paris</span>
+    <span>Two collections a year. Twelve pieces each.</span>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": []
+}
+{% endschema %}

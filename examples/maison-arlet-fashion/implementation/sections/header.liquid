@@ -1,0 +1,25 @@
+<header class="site-header">
+  <nav class="site-nav site-nav-left" aria-label="Collections">
+    <ul>
+      {%- for link in linklists.main-menu.links -%}
+        <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+      {%- endfor -%}
+    </ul>
+  </nav>
+
+  <a class="wordmark" href="{{ routes.root_url }}">Maison Arlet</a>
+
+  <div class="site-nav site-nav-right">
+    <a href="{{ routes.search_url }}">Search</a>
+    <a href="{{ routes.cart_url }}">
+      Bag{% if cart.item_count > 0 %} ({{ cart.item_count }}){% endif %}
+    </a>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}

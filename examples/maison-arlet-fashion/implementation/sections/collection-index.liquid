@@ -1,0 +1,74 @@
+<section class="collection-index" id="collection-index">
+  <header class="index-head">
+    <p class="label">{{ section.settings.kicker }}</p>
+    <h2>{{ section.settings.heading }}</h2>
+    <p class="index-note">{{ section.settings.note }}</p>
+  </header>
+
+  {%- assign collection = collections[section.settings.collection] -%}
+  <ol class="index-list">
+    {%- for product in collection.products -%}
+      <li class="index-item{% if forloop.index == 2 or forloop.index == 5 or forloop.index == 8 or forloop.index == 11 %} index-item-offset{% endif %}">
+        <a class="index-media" href="{{ product.url }}">
+          {%- if product.featured_image -%}
+            {%- assign item_alt = product.featured_image.alt | default: product.title -%}
+            {{
+              product.featured_image
+              | image_url: width: 1400
+              | image_tag: loading: 'lazy', alt: item_alt
+            }}
+          {%- endif -%}
+        </a>
+        <div class="index-meta">
+          <span class="index-no">Nº {{ forloop.index | prepend: '00' | slice: -2, 2 }}</span>
+          <h3 class="index-title"><a href="{{ product.url }}">{{ product.title }}</a></h3>
+          {%- if product.metafields.arlet.fabric != blank -%}
+            <p class="index-fabric">{{ product.metafields.arlet.fabric }}</p>
+          {%- endif -%}
+          <p class="index-price">
+            {{ product.price | money }}
+            {%- unless product.available %}
+              <span class="index-finished">The fabric is finished</span>
+            {%- endunless -%}
+          </p>
+        </div>
+      </li>
+    {%- endfor -%}
+  </ol>
+</section>
+
+{% schema %}
+{
+  "name": "Collection index",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "The season's collection"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Small line above",
+      "default": "The collection"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Twelve pieces"
+    },
+    {
+      "type": "textarea",
+      "id": "note",
+      "label": "Note under the heading",
+      "default": "Each piece is cut and sewn to order in the atelier. When a fabric is finished, the piece is finished, and it is marked here."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection index"
+    }
+  ]
+}
+{% endschema %}

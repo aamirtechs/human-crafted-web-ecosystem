@@ -1,0 +1,64 @@
+/* Forno Vivo design tokens.
+   Source: the bakery's physical world. Flour, ink, oven brick.
+   Frozen at Phase 5 of the workflow. Changes require a decision-log entry. */
+
+:root {
+  /* Color */
+  --fv-paper: #FAF6ED;          /* flour white, the page */
+  --fv-paper-deep: #F1EADA;     /* shaded flour, footer and schedule band */
+  --fv-ink: #1B1712;            /* ink black, text and masthead */
+  --fv-ink-soft: #4A4237;       /* softened ink, long passages */
+  --fv-grey: #6E6455;           /* warm grey, secondary text */
+  --fv-line: #D9CFBD;           /* hairline rule */
+  --fv-line-strong: #1B1712;    /* the thick rule under the masthead */
+  --fv-accent: #B23A2E;         /* brick red: dateline, reserve, sold out. Nothing else. */
+  --fv-accent-ink: #8E2B21;     /* brick red darkened for small text on paper */
+  --fv-focus: #1D4ED8;          /* focus ring only, never decoration */
+
+  /* Type */
+  --fv-font-display: "Fraunces", "Georgia", serif;
+  --fv-font-text: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --fv-size-base: 1.0625rem;    /* 17px */
+  --fv-scale: 1.25;
+  --fv-size-small: 0.8125rem;
+  --fv-size-lede: 1.3125rem;
+  --fv-size-h3: 1.625rem;
+  --fv-size-h2: 2.0625rem;
+  --fv-size-display: 3.25rem;
+  --fv-size-masthead: 4.5rem;
+  --fv-leading-body: 1.55;
+  --fv-leading-tight: 1.08;
+  --fv-measure: 62ch;
+
+  /* Space: 4px base, editorial rhythm */
+  --fv-space-1: 0.25rem;
+  --fv-space-2: 0.5rem;
+  --fv-space-3: 0.75rem;
+  --fv-space-4: 1rem;
+  --fv-space-6: 1.5rem;
+  --fv-space-8: 2rem;
+  --fv-space-12: 3rem;
+  --fv-space-16: 4rem;
+  --fv-space-24: 6rem;
+
+  /* Layout */
+  --fv-container: 72rem;
+  --fv-gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Borders and radius: paper has edges, not pills */
+  --fv-radius: 0;
+  --fv-radius-input: 2px;
+  --fv-rule: 1px solid var(--fv-line);
+  --fv-rule-strong: 3px solid var(--fv-line-strong);
+  --fv-rule-double: 4px double var(--fv-line-strong);
+
+  /* Motion: one job, confirm state. Nothing floats. */
+  --fv-ease: ease-out;
+  --fv-duration: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fv-duration: 0ms;
+  }
+}

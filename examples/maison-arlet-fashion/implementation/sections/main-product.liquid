@@ -1,0 +1,129 @@
+<section class="product">
+  <div class="product-gallery">
+    {%- for media in product.media -%}
+      <figure class="product-figure">
+        {%- assign media_alt = media.alt | default: product.title -%}
+        {{
+          media
+          | image_url: width: 1600
+          | image_tag: loading: 'lazy', alt: media_alt
+        }}
+      </figure>
+    {%- endfor -%}
+  </div>
+
+  <div class="product-column">
+    {%- if product.collections.first -%}
+      <p class="label">
+        <a href="{{ product.collections.first.url }}">{{ product.collections.first.title }}</a>
+      </p>
+    {%- endif -%}
+
+    <h1 class="product-title">{{ product.title }}</h1>
+    <p class="product-price">{{ product.price | money }}</p>
+
+    <div class="product-facts">
+      {%- if product.metafields.arlet.fabric != blank -%}
+        <div class="fact">
+          <span class="fact-label">Fabric</span>
+          <p>{{ product.metafields.arlet.fabric }}</p>
+        </div>
+      {%- endif -%}
+
+      {%- if product.metafields.arlet.construction != blank -%}
+        <div class="fact">
+          <span class="fact-label">Construction</span>
+          <p>{{ product.metafields.arlet.construction }}</p>
+        </div>
+      {%- endif -%}
+
+      <div class="fact">
+        <span class="fact-label">Time</span>
+        <p>
+          {%- if product.metafields.arlet.lead_time != blank -%}
+            {{ product.metafields.arlet.lead_time }}
+          {%- else -%}
+            {{ section.settings.lead_time }}
+          {%- endif -%}
+        </p>
+      </div>
+
+      <div class="fact">
+        <span class="fact-label">Fitting</span>
+        <p>{{ section.settings.fitting }}</p>
+      </div>
+    </div>
+
+    {%- if product.description != blank -%}
+      <div class="product-description">
+        {{ product.description }}
+      </div>
+    {%- endif -%}
+
+    {% form 'product', product, class: 'product-form' %}
+      {%- unless product.has_only_default_variant -%}
+        <label class="fact-label" for="VariantSelect">Size, as a starting point</label>
+        <select id="VariantSelect" name="id" class="variant-select">
+          {%- for variant in product.variants -%}
+            <option
+              value="{{ variant.id }}"
+              {% if variant == product.selected_or_first_available_variant %}selected="selected"{% endif %}
+              {% unless variant.available %}disabled{% endunless %}
+            >
+              {{ variant.title }} - {{ variant.price | money }}
+            </option>
+          {%- endfor -%}
+        </select>
+        <p class="form-note">
+          The size begins the conversation. The garment is then cut to your
+          measurements, taken at the fitting or from the kit we send by post.
+        </p>
+      {%- else -%}
+        <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+      {%- endunless -%}
+
+      {%- if product.available -%}
+        <button type="submit" class="buy-button">Order {{ product.title }}</button>
+      {%- else -%}
+        <p class="buy-finished">The fabric for this piece is finished.</p>
+      {%- endif -%}
+
+      <div class="order-terms">
+        <p>{{ section.settings.deposit }}</p>
+        <p>{{ section.settings.returns }}</p>
+      </div>
+    {% endform %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product, made to order",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "lead_time",
+      "label": "Lead time, default text",
+      "default": "Cut and sewn to order. Ready in six to eight weeks from the fitting. The date is confirmed by letter before the deposit is taken, and it is kept."
+    },
+    {
+      "type": "textarea",
+      "id": "fitting",
+      "label": "Fitting text",
+      "default": "One fitting is included, in Paris or by video, and one round of alterations after delivery. Most clients need neither the second visit nor the alterations; the pattern is made from twenty-one measurements, not from a size."
+    },
+    {
+      "type": "textarea",
+      "id": "deposit",
+      "label": "Deposit terms",
+      "default": "One half is taken at order, the balance before delivery. The studio confirms the order and the delivery date by letter within two working days. Nothing is cut before that letter is answered."
+    },
+    {
+      "type": "textarea",
+      "id": "returns",
+      "label": "Returns, stated plainly",
+      "default": "A garment made to your measurements cannot be returned for a change of mind, and the law of France and the European Union says so for goods made to order. If the garment does not match the agreed measurements or the stated fabric, the house remakes or refunds it in full. That has happened twice since 2016."
+    }
+  ]
+}
+{% endschema %}
