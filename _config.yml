@@ -1,0 +1,10 @@
+title: Human-Crafted Web Ecosystem
+description: A complete system for building websites that look human-crafted, not AI-generated. Design philosophy, reference analysis, design tokens, verified modules for 10 platforms, 22 category playbooks, templates, patterns, examples, and an anti-slop QA gate.
+lang: en-US
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-readme-index
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
