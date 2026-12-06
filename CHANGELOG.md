@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.2.3] - 2026-12-06
+
+### Changed
+
+- The agent prompts now carry their own permission line (read every document; run the repository's check scripts after inspecting them), and the prompts section explains what code the repository contains and that nothing runs on clone or on reading. This answers the caution a careful agent raises when asked to work from a cloned repository, which a live test of the theme prompt surfaced.
+
 ## [1.2.2] - 2026-12-06
 
 ### Added

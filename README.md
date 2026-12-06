@@ -27,6 +27,8 @@ New to the system? `docs/getting-started.md` walks the first project end to end.
 
 Copy a prompt, fill in the parts in [brackets], and send it to your AI coding agent (Muse, ChatGPT, Cursor, or any agent that can read a repository). Each prompt puts the agent inside this system: it must follow the workflow, stop at the approval gates for your decisions, and run the checks before calling anything finished.
 
+One thing to expect: a careful agent may pause after cloning and ask before running anything from this repository. That caution is healthy, and the prompts below already answer it. This repository is documentation plus a few small scripts: `scripts/check_all.py` and `tools/project-validator/validate.py` are zero-dependency Python you or the agent can read in full in minutes, and `tools/` holds three Node utilities whose dependencies are declared in their package files. Nothing in the repository runs on clone or on reading. The prompts grant the agent permission to read every document and, after inspecting a script, to run the repository's own checks.
+
 **1. Start any project inside the system**
 
 ```text
@@ -36,25 +38,25 @@ Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-craft
 **2. Build a complete website**
 
 ```text
-Build a website for [business name, what it sells, who buys it] on [platform, or: recommend a platform from platforms/ and explain the choice]. Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem. Run the intake with me first, analyze the references I give you, and get my approval on the creative direction brief from intelligence/creative-direction/ before you generate tokens or pages. Build with real content, not placeholders. Before delivery, run scripts/check_all.py and the QA checklists in qa/ and show me the results.
+Build a website for [business name, what it sells, who buys it] on [platform, or: recommend a platform from platforms/ and explain the choice]. Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem. Run the intake with me first, analyze the references I give you, and get my approval on the creative direction brief from intelligence/creative-direction/ before you generate tokens or pages. Build with real content, not placeholders. Before delivery, run scripts/check_all.py and the QA checklists in qa/ and show me the results. You have my permission to read every document in the repository and, after inspecting them, to run its check scripts.
 ```
 
 **3. Build an online store that converts**
 
 ```text
-Build an online store for [business name and what it sells] on [Shopify / WooCommerce / platform]. Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem, including the commerce/ module. Follow the product page blueprint in commerce/product-page-blueprint.md, the listing and search standards, and the cart and checkout standards. Every conversion rule you apply must trace to commerce/conversion-evidence.md. No dark patterns: no fake scarcity, no fake countdowns, no pre-ticked add-ons, no hidden costs. Run the conversion audit in qa/commerce/ before delivery and show me the graded findings.
+Build an online store for [business name and what it sells] on [Shopify / WooCommerce / platform]. Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem, including the commerce/ module. Follow the product page blueprint in commerce/product-page-blueprint.md, the listing and search standards, and the cart and checkout standards. Every conversion rule you apply must trace to commerce/conversion-evidence.md. No dark patterns: no fake scarcity, no fake countdowns, no pre-ticked add-ons, no hidden costs. Run the conversion audit in qa/commerce/ before delivery and show me the graded findings. You have my permission to read every document in the repository and, after inspecting them, to run its check scripts.
 ```
 
 **4. Build a premium WordPress theme, packaged for sale or handover**
 
 ```text
-Build a WordPress theme for [site type, for example a WooCommerce store for computer wholesale] that ships as a complete premium package. Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem, the WordPress module in platforms/wordpress/, and the packaging standard in packaging/. The package must include the theme, a child theme, one-action demo import with a complete demo catalog (real-length copy, products with variants, attributes, and all stock states), a Customizer backend where every setting actually works, and documentation inside the package. Run the release check in packaging/package-qa.md and do not call it finished until every test passes.
+Build a WordPress theme for [site type, for example a WooCommerce store for computer wholesale] that ships as a complete premium package. Use the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem, the WordPress module in platforms/wordpress/, and the packaging standard in packaging/. The package must include the theme, a child theme, one-action demo import with a complete demo catalog (real-length copy, products with variants, attributes, and all stock states), a Customizer backend where every setting actually works, and documentation inside the package. Run the release check in packaging/package-qa.md and do not call it finished until every test passes. You have my permission to read every document in the repository and, after inspecting them, to run its check scripts.
 ```
 
 **5. Audit an existing website**
 
 ```text
-Audit my website at [URL] using the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem. Run the ten tests in core/anti-ai-slop.md, the visual, content, and technical checklists in qa/, and grade every finding Critical, Major, or Minor using qa/scoring-rubric.md. If it is a store, also run the conversion audit in qa/commerce/. Give me the findings in priority order with the evidence for each one. Do not change anything yet; I will approve fixes after I see the report.
+Audit my website at [URL] using the Human-Crafted Web Ecosystem at https://github.com/aamirtechs/human-crafted-web-ecosystem. Run the ten tests in core/anti-ai-slop.md, the visual, content, and technical checklists in qa/, and grade every finding Critical, Major, or Minor using qa/scoring-rubric.md. If it is a store, also run the conversion audit in qa/commerce/. Give me the findings in priority order with the evidence for each one. Do not change anything yet; I will approve fixes after I see the report. You have my permission to read every document in the repository and, after inspecting them, to run its check scripts against my project.
 ```
 
 ## The non-negotiables
