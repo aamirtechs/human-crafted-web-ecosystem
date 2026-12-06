@@ -18,6 +18,16 @@ The general definitions are in [qa/scoring-rubric.md](../scoring-rubric.md). App
 
 Grades are starting points, adjusted by category and placement the way the rubric describes: the same defect on the store's best-selling product is graded harder than on a long-tail product, and a defect in the primary journey is graded harder than the same defect in an account page.
 
+## Audit: storefront availability
+
+Checked first, logged out, before any page audit. A store a visitor cannot reach has no other scores.
+
+| Check | Severity |
+| --- | --- |
+| The shop, category, and product pages render the catalog to a logged-out visitor: no coming soon mode, maintenance mode, or platform placeholder in front of them (WooCommerce enables store coming soon mode by default on new installs) | Critical |
+| The site title and tagline are the business's own, not the platform defaults | Major |
+| A test order can be placed end to end by a guest | Critical if it cannot |
+
 ## Audit: product page
 
 Against [commerce/product-page-blueprint.md](../../commerce/product-page-blueprint.md). Audited on the store's best-selling product, one product with many variants, one product with low stock, and one out-of-stock product.

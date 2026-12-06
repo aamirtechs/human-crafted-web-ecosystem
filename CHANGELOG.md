@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.2.4] - 2026-12-06
+
+### Changed
+
+- Fixes from the first live test of a package built with this system (the StockLedger Wholesale theme, installed and demo-imported on a fresh WordPress): the import and pages were complete, but the shop and product pages sat behind WooCommerce's coming soon page, which new WooCommerce installs enable by default, and the site still carried the platform's default title and tagline. The standards now close both gaps. The WordPress module documents the coming soon default and the logged-out check it demands. The demo content standard makes site title and tagline part of the imported settings and adds a completeness check: viewed logged out, no page may show a platform placeholder. The package QA demo-import test verifies the storefront logged out before it can pass. The commerce audit gains a storefront availability section, checked first, with a hidden store graded Critical.
+
 ## [1.2.3] - 2026-12-06
 
 ### Changed

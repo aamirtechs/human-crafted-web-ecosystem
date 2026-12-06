@@ -162,6 +162,7 @@ Commerce on WordPress means WooCommerce, a plugin. The theme's job is integratio
 - Product gallery features are separate declarations: `wc-product-gallery-zoom`, `wc-product-gallery-lightbox`, `wc-product-gallery-slider`.
 - Block themes are treated as WooCommerce-compatible without the base declaration, and WooCommerce pages are customized with blocks and HTML templates instead.
 - Checkout, payment gateways, tax, and orders are WooCommerce and gateway concerns. A theme must never touch payment handling.
+- New WooCommerce installs (version 8 and later) turn on the store coming soon mode by default: shop, category, and product pages show a coming soon page to logged-out visitors while the rest of the site looks finished, until the store is set live under WooCommerce settings, Site visibility. A theme cannot and should not override this. Every store delivery, demo import, and QA run therefore includes one check made logged out: the shop page and a product page render the catalog. A store that only the admin can see has not launched. (Learned on a live test install, 2026-12-06: pages and imported content were perfect while the shop sat behind the coming soon page.)
 
 ## 10. Responsive, SEO, accessibility, performance, security
 
