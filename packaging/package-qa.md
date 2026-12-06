@@ -24,6 +24,8 @@ Walk the settings inventory in [packaging/admin-and-settings.md](admin-and-setti
 
 Pass conditions: every setting produces its documented effect (the wiring rule); defaults shown in the admin match the inventory; color and type settings stay inside the token system at every offered value, with background and foreground pairs holding contrast; settings survive a page reload and, on WordPress, a switch to the included child theme and back. A setting that changes nothing, changes the wrong thing, or only works in the parent theme fails the package.
 
+The same wiring rule applies to script-driven components, and at least one is exercised in a browser during this test, not only inspected: a sticky buy bar scrolled into view, a menu opened on a phone-width screen, a gallery changed by a variant choice. A component whose markup, stylesheet, and script disagree on a class name or hook is an unwired setting by another name. (Learned on the StockLedger build, 2026-12-06: the sticky buy bar rendered with one class while the stylesheet and script used another, so it could never appear, and no static check caught it.)
+
 ### 4. Update test
 
 Simulate the buyer's first update. Start from the previous released version, customized the documented way: on WordPress, an active child theme carrying template and style changes, plus changed settings; on Shopify, a theme copy with merchant setting changes and a section edit. Install the new version by the normal update route.

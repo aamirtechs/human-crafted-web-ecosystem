@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.2.5] - 2026-12-06
+
+### Changed
+
+- The remaining lessons from the StockLedger live test and screenshot review, completing the v1.2.4 fixes. The demo content standard now requires a store demo's settings step to carry the store setup values (currency and country the demo prices are written in, and the store visibility state), with every platform setting the import touches reported as its own line in the import results, and requires the demo menu to mirror the store's structure (home, shop, populated categories, then information pages) rather than listing pages only. The package QA settings test now applies the wiring rule to script-driven components and requires at least one to be exercised in a browser, after the StockLedger sticky buy bar shipped with a class name its stylesheet and script did not use and no static check caught it.
+
 ## [1.2.4] - 2026-12-06
 
 ### Changed
