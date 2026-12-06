@@ -85,6 +85,9 @@ REQUIRED_ROOT_FILES = [
     "qa/anti-slop-checklist.md",
     "qa/scoring-rubric.md",
     "intelligence/README.md",
+    "commerce/README.md",
+    "commerce/conversion-evidence.md",
+    "packaging/README.md",
     "tools/README.md",
     "docs/maintenance.md",
 ]

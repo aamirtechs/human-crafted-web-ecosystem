@@ -2,6 +2,18 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.2.0] - 2026-12-06
+
+### Added
+
+- `commerce/`: the evidence layer for online stores. `conversion-evidence.md` records the research base with attribution and dates (Baymard's abandonment average of about 70 percent and its survey reasons, the about 35 percent checkout design estimate, Nielsen Norman Group product page themes, Deloitte's 2020 speed study and the Google/SOASTA bounce findings), each finding paired with what it means for the build and governed by a re-verification rule. `product-page-blueprint.md` specifies the complete product page with every feature graded Mandatory, Recommended, or Situational; `listing-and-search.md`, `cart-and-checkout.md`, and `optimization.md` (store performance budgets and an honest experimentation method) complete the standards. The honesty rule overrides conversion advice: fake scarcity, fake countdowns, pre-ticked add-ons, and drip pricing are evidence-test failures.
+- `qa/commerce/`: the conversion audit, severity-graded under the canonical rubric and run at Phase 12 with a test payment, a failed payment, and a wrong address.
+- `packaging/`: the premium package standard for themes. Complete contents (theme, child theme where the platform has them, demo content, documentation, changelog, credits), a demo data standard with a full demo catalog for store themes and one-action import per platform, a settings backend standard (every setting wired, tested, and safe by default), the documentation set that ships inside the package, and a six-test release check covering fresh install, demo import, settings, update, removal, and performance.
+
+### Changed
+
+- The ecommerce playbook and both product page templates now point to the commerce blueprints; the WordPress and Shopify modules point to the packaging standard; Phase 14 delivery requires a theme deliverable to ship to the packaging standard with its release check recorded; the checker requires the new modules' entry files.
+
 ## [1.1.2] - 2026-12-06
 
 ### Changed

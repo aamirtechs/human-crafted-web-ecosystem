@@ -6,6 +6,8 @@ The product page gives one specific item everything a buyer needs to choose it, 
 
 Visitor question: "Is this exact thing right for me, what does it cost as I want it, and when would I have it?"
 
+For an online store, the feature-level build standard for this page is `../../commerce/product-page-blueprint.md`; this template gives the structure, the blueprint grades every feature on it.
+
 ## Structure
 
 ### 1. Buy column: name, price, configuration, action

@@ -24,9 +24,11 @@ Most AI-built websites fail the same way: a gradient hero, three identical cards
 | --- | --- |
 | `core/` | Design philosophy, the anti-AI-slop standard (ten tests, severity levels, validation levels), the design decision record, creative direction, project memory, the reference intake and analysis system, and the 14-phase creation workflow. |
 | `intelligence/` | The thinking layer: brand analysis, reference intelligence with evidence tracking, design synthesis with conflict resolution, the creative direction engine, design feasibility, the design originality engine, and typography, color, content, and asset intelligence. |
-| `design-system/` | Tokens (color, typography, spacing, grid, radius, shadow), token generation rules, font pairing library, component specifications, six design direction presets, and a library of twelve section compositions. |
+| `design-system/` | Tokens (color, typography, spacing, grid, radius, shadow), token generation rules, font pairing library, component specifications, six design direction presets, and a library of thirteen section compositions. |
 | `platforms/` | One module per platform: verified requirements, project structure, build and deploy, marketplace rules where they exist. Plus the ten-platform capability matrix, version tracking, and platform validation. |
 | `categories/` | Playbooks for 22 website categories: layouts, components, content, and design considerations per category. |
+| `commerce/` | The evidence layer for online stores: the research base (Baymard, Nielsen Norman Group, Deloitte, Google), the product page blueprint, listing and search standards, cart and checkout standards, and optimization and experimentation. |
+| `packaging/` | The premium package standard for themes: complete contents, demo content with full demo catalogs, a fully wired settings backend, shipped documentation, and the release check a package must pass before it ships. |
 | `templates/` | Complete page templates with realistic content structure and responsive behavior, plus project templates (design decision record, image art direction). |
 | `patterns/` | Interaction patterns: navigation, mega menus, forms, galleries, states, and motion. |
 | `examples/` | Complete example projects, each with its reference analysis, design decision record, art direction document, tokens, and QA record. |

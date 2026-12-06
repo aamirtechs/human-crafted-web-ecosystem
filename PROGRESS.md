@@ -72,6 +72,12 @@ This file tracks the construction of the repository itself, phase by phase. An i
 - [x] Platform capability matrix for all ten platforms
 - [x] Platform version tracking and platform validation
 
+## Phase 10: Commerce and packaging (v1.2.0)
+
+- commerce/: the evidence layer for online stores. conversion-evidence.md carries the research base (Baymard abandonment and checkout findings, Nielsen Norman Group themes, Deloitte 2020 and Google/SOASTA speed findings), every finding attributed, dated, and paired with what it means for the build, under a re-verification rule. The product page blueprint grades every feature Mandatory, Recommended, or Situational; listing-and-search.md, cart-and-checkout.md, and optimization.md (performance budgets plus an honest experimentation method) complete the standards, and qa/commerce/ runs the severity-graded conversion audit at Phase 12. The honesty rule overrides conversion advice throughout: no dark patterns.
+- packaging/: the premium package standard for themes, at the level sold on marketplaces such as ThemeForest. Complete contents, demo content with a full demo catalog and one-action import, a settings backend where every option is wired and tested, documentation shipped inside the package, and a six-test release check (fresh install, demo import, settings, update, removal, performance) that a package must pass before it ships.
+- Wiring: the ecommerce playbook, both product page templates, the WordPress and Shopify modules, the Phase 14 delivery step, the QA index, and the repository map all point at the two modules, and the checker now requires their entry files.
+
 ## Phase 9: QA engines, tools, anti-slop upgrade (v1.1.0)
 
 - [x] Anti-slop standard extended to ten tests, with severity levels and validation levels

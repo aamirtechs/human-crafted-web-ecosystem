@@ -201,5 +201,9 @@ For the WordPress.org Theme Directory: upload the zip through the theme submissi
 - [ ] `readme.txt` lists licenses and sources for every bundled font, image, and library.
 - [ ] Handover notes cover: how to update content, how to update the theme, and what breaks if plugins are removed.
 
+## Theme packages
+
+When the deliverable is a theme rather than a single client's site, it ships to the premium package standard in `../../packaging/`: the theme plus a child theme, demo content with one-action import (for a store, a complete demo catalog), a Customizer backend where every setting is wired and tested, documentation inside the package, and the release check in `../../packaging/package-qa.md` passed before delivery.
+
 Last verified: 2026-12-06
 Sources used: WordPress Theme Handbook, Required Theme Files (developer.wordpress.org); Your First Theme (developer.wordpress.org); Theme Directory Review Requirements (make.wordpress.org); WordPress Requirements (wordpress.org/about/requirements); WooCommerce developer documentation on block theme migration and theme support (developer.woocommerce.com).

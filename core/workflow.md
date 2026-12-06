@@ -58,7 +58,7 @@ Entry: QA record. Work: fix in priority order: identity failures first, then usa
 
 ## Phase 14: Deliver
 
-Entry: QA passed. Work: package the complete project per the platform module's delivery rules, with a short handover document: what was built, the decision log, the QA record, how to update content, and what to watch. Exit: the client can run, edit, and extend the site without the builder in the room.
+Entry: QA passed. Work: package the complete project per the platform module's delivery rules, with a short handover document: what was built, the decision log, the QA record, how to update content, and what to watch. When the deliverable is a theme (for the client's own use or for sale), it ships to the premium package standard in `packaging/`: complete contents, demo content, a fully wired settings backend, shipped documentation, and the package release check in `packaging/package-qa.md` passed and recorded. Exit: the client can run, edit, and extend the site without the builder in the room.
 
 ## Approval gates
 

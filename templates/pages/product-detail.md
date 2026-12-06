@@ -6,7 +6,7 @@ The product detail page turns a specific item a visitor is already considering i
 
 Visitor question: "Is this exact boot, in my size and width, the right one for my work, what will it cost me in total, and when will it reach me?"
 
-Related patterns: `../../patterns/forms-validation.md` for variant and quantity errors, `../../patterns/empty-states.md` for sold out states. Platform constraints are summarised in `../../platforms/` and not repeated here.
+Related patterns: `../../patterns/forms-validation.md` for variant and quantity errors, `../../patterns/empty-states.md` for sold out states. Platform constraints are summarised in `../../platforms/` and not repeated here. For an online store, the feature-level build standard for this page is `../../commerce/product-page-blueprint.md`; this template gives the structure, the blueprint grades every feature on it.
 
 ## Structure
 

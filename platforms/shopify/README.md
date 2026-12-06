@@ -195,5 +195,9 @@ Theme Store submission adds: a Partner account, the requirements in section 5 ve
 - [ ] Merchant edits made in the editor during testing were pulled back into the codebase before final push.
 - [ ] Handover notes cover: what is a setting versus what is code, how to add a section, and which apps the theme depends on.
 
+## Theme packages
+
+When the deliverable is a theme rather than a single merchant's store, it ships to the premium package standard in `../../packaging/`: settings defaults that reproduce the demo configuration, demo products supplied as an importable file (a theme file cannot carry products), presets for the demo layouts, documentation inside the package, and the release check in `../../packaging/package-qa.md` passed before delivery.
+
 Last verified: 2026-12-06
 Sources used: Theme architecture (shopify.dev); Theme Store requirements (shopify.dev); Liquid reference and Shopify CLI documentation (shopify.dev).
