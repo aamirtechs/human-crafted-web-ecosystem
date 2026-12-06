@@ -10,6 +10,19 @@ Most AI-built websites fail the same way: a gradient hero, three identical cards
 - Agencies and freelancers who need a repeatable process across WordPress, Shopify, Webflow, Framer, Wix, Squarespace, Next.js, Astro, Nuxt, and plain HTML/CSS/JS.
 - Anyone who wants every project to start from real references and real brand decisions instead of a blank prompt.
 
+## How to use this
+
+<p><a class="btn" href="https://github.com/aamirtechs/human-crafted-web-ecosystem">View on GitHub</a></p>
+
+You do not read this repository cover to cover. You run a project through it.
+
+1. **Start every project the same way.** Open `core/workflow.md` and work the phases in order. Phase 1 is the intake in `core/reference-intake.md`: business identity, references, constraints, and the unknowns list. Nothing is designed before that exists.
+2. **Pick your route.** Building a website end to end: follow the workflow, the category playbook for the site type in `categories/`, and the platform module in `platforms/`. Building an online store: add the `commerce/` module, whose product page blueprint, checkout standards, and conversion audit are based on published usability research. Shipping a theme for clients or for sale: add the `packaging/` standard, so the theme ships complete with demo content, a working settings backend, and documentation. Improving an existing site: start at the QA gate in `qa/` and work backwards from what fails.
+3. **Work with an AI assistant inside the system.** Clone the repository, point your assistant at it, and instruct it to follow the workflow and stop at the approval gates. The gates are where you decide: the intake, the reference synthesis, the creative direction, the tokens, and the final QA. The assistant does the analysis, the build, and the checking between them.
+4. **Run the checks before anything ships.** `python3 scripts/check_all.py` from the repository root, then the human checklists in `qa/` for your project type. A project that fails the gate is not finished, whatever the deadline says.
+
+New to the system? `docs/getting-started.md` walks the first project end to end.
+
 ## The non-negotiables
 
 1. **References before pixels.** No design work starts until at least one reference site has been analyzed with the worksheet in `core/reference-analysis.md`.

@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.2.1] - 2026-12-06
+
+### Added
+
+- A "How to use this" section on the repository home page and the published site: the four working routes (a website end to end, an online store, a theme package, improving an existing site), how to work with an AI assistant inside the system through the approval gates, and the checks to run before shipping, with a View on GitHub button.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added
