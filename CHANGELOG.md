@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.1.2] - 2026-12-06
+
+### Changed
+
+- `core/reference-intake.md` extended inside its existing six sections: Section 1 gains differentiation in the client's own words, the three most common customer objections, and the questions customers need answered before acting. Section 3 gains existing brand rules, preservation rulings (must be preserved, may be improved, may be replaced) for existing assets, and a missing information record. Section 4 requires a five-field record for every requested page (purpose, audience, main question, primary action, required content and functionality), which becomes the Phase 8 page inventory. Section 5 becomes Voice and personality, adding the visual half: how the business should feel, three characteristics the visual identity should communicate, and the visual expressions that would feel wrong. The output gains a fourth artifact, the open items list (unanswered questions, assumptions requiring confirmation, claims requiring verification, preserved assets and rules), and the governing distinction that a client preference is evidence to evaluate, not an instruction to execute.
+
 ## [1.1.1] - 2026-12-06
 
 ### Changed
