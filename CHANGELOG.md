@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.2.2] - 2026-12-06
+
+### Added
+
+- A "Prompts for your AI agent" section on the repository home page and the published site: five copy-ready prompts (start a project inside the system, build a complete website, build an online store that converts, build a premium WordPress theme package, audit an existing website), each instructing the agent to follow the workflow, stop at the approval gates, and run the checks before calling work finished.
+
 ## [1.2.1] - 2026-12-06
 
 ### Added
