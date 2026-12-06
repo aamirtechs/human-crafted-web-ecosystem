@@ -2,6 +2,20 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.1.0] - 2026-12-06
+
+### Added
+
+- Intelligence layer (`intelligence/`): brand analysis, reference intelligence with evidence tracking (observed, inferred, unknown), design synthesis with a conflict resolution framework, a creative direction engine with an approval gate, a design feasibility check with intent-preserving alternatives, the design originality engine, and typography, color, content, and asset intelligence, including a natural-language quality gate and an asset register.
+- Core additions: the design decision record standard, design originality, creative direction, and project memory.
+- Design system expansion: six design direction presets, a thirteen-entry section composition library, token generation procedure and rules, and design validation.
+- Platform intelligence: a capability matrix for all ten platforms, version tracking, and platform validation.
+- QA expansion: the anti-slop standard extended from five tests to ten (repetition, mobile, interaction, accessibility, evidence), severity levels (Critical, Major, Minor) with a canonical scoring rubric, quality standards for visual, responsive, interaction, asset, and platform quality, and test engines for visual regression, accessibility, responsive testing, performance, content quality, and the originality audit.
+- Tools (`tools/`): Playwright screenshot capture, a reference style extractor, a sharp and svgo asset optimizer, and a zero-dependency project validator.
+- Example projects: a design decision record and an image art direction document for each of the three examples.
+- Project templates for the design decision record and image art direction.
+- Docs: advanced workflows, integrations, and quality standards.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added

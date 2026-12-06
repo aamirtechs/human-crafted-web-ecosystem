@@ -49,3 +49,35 @@ This file tracks the construction of the repository itself, phase by phase. An i
 - [x] Automated checks in `scripts/`, passing on this repository
 - [x] Getting started, FAQ, troubleshooting, maintenance docs
 - [x] Final consistency review
+
+## Phase 7: Intelligence layer (v1.1.0)
+
+- [x] Brand analysis and audience analysis
+- [x] Reference intelligence system: report template, worked example, evidence tracking (observed, inferred, unknown)
+- [x] Design synthesis engine with conflict resolution framework
+- [x] Creative direction engine: brief template, worked example, approval gate
+- [x] Design feasibility check and intent-preserving alternatives
+- [x] Design originality engine: identity record with comparison scoring, identity record template
+- [x] Typography intelligence and color intelligence
+- [x] Content intelligence with the natural-language quality gate
+- [x] Asset intelligence with the asset register template
+- [x] Core additions: design originality, creative direction, project memory, design decision record
+
+## Phase 8: Design system and platform expansion (v1.1.0)
+
+- [x] Six design direction presets with combining rules
+- [x] Section composition library: thirteen compositions in four groups
+- [x] Token generation procedure and generation rules
+- [x] Design validation against tokens and the identity record
+- [x] Platform capability matrix for all ten platforms
+- [x] Platform version tracking and platform validation
+
+## Phase 9: QA engines, tools, anti-slop upgrade (v1.1.0)
+
+- [x] Anti-slop standard extended to ten tests, with severity levels and validation levels
+- [x] QA standards: visual, responsive, interaction, asset, platform compliance, canonical scoring rubric
+- [x] QA engines: visual regression, accessibility, responsive testing, performance, content quality, originality audit
+- [x] Tools: screenshot capture, reference style extractor, asset optimizer, project validator
+- [x] Example projects: design decision records and art direction documents for all three
+- [x] Docs: advanced workflows, integrations, quality standards
+- [x] Final consistency review and automated checks passing

@@ -13,7 +13,7 @@ Most AI-built websites fail the same way: a gradient hero, three identical cards
 ## The non-negotiables
 
 1. **References before pixels.** No design work starts until at least one reference site has been analyzed with the worksheet in `core/reference-analysis.md`.
-2. **Every project gets its own identity.** Two projects in this system must never share the same hero layout, type pairing, and color story by accident. Identity is a decision, recorded in the project brief.
+2. **Every project gets its own identity.** Two projects in this system must never share the same hero layout, type pairing, and color story by accident. Identity is a decision, recorded in the project's identity record and decision record, and compared against previous projects before design begins.
 3. **Tokens before components.** Color, type, spacing, and radius come from the design system in `design-system/`, adapted per project, never invented mid-page.
 4. **Platform rules are verified, not remembered.** Each module in `platforms/` documents requirements checked against official documentation, with links, and separates mandatory rules from recommendations.
 5. **Nothing ships without the QA gate.** `qa/anti-slop-checklist.md` plus the automated checks in `scripts/` must pass. A site that compiles is not a site that is finished.
@@ -22,23 +22,25 @@ Most AI-built websites fail the same way: a gradient hero, three identical cards
 
 | Directory | What lives there |
 | --- | --- |
-| `core/` | Design philosophy, the anti-AI-slop standard, the reference intake and analysis system, and the 14-phase creation workflow. |
-| `design-system/` | Tokens (color, typography, spacing, grid, radius, shadow), font pairing library, and component specifications. |
-| `platforms/` | One module per platform: verified requirements, project structure, build and deploy, marketplace rules where they exist. |
+| `core/` | Design philosophy, the anti-AI-slop standard (ten tests, severity levels, validation levels), the design decision record, creative direction, project memory, the reference intake and analysis system, and the 14-phase creation workflow. |
+| `intelligence/` | The thinking layer: brand analysis, reference intelligence with evidence tracking, design synthesis with conflict resolution, the creative direction engine, design feasibility, the design originality engine, and typography, color, content, and asset intelligence. |
+| `design-system/` | Tokens (color, typography, spacing, grid, radius, shadow), token generation rules, font pairing library, component specifications, six design direction presets, and a library of twelve section compositions. |
+| `platforms/` | One module per platform: verified requirements, project structure, build and deploy, marketplace rules where they exist. Plus the ten-platform capability matrix, version tracking, and platform validation. |
 | `categories/` | Playbooks for 22 website categories: layouts, components, content, and design considerations per category. |
-| `templates/` | Complete page templates with realistic content structure and responsive behavior. |
+| `templates/` | Complete page templates with realistic content structure and responsive behavior, plus project templates (design decision record, image art direction). |
 | `patterns/` | Interaction patterns: navigation, mega menus, forms, galleries, states, and motion. |
-| `examples/` | Complete example projects, each with its reference analysis, tokens, and QA record. |
-| `qa/` | Visual, content, and technical checklists plus the scoring rubric. |
-| `scripts/` | Automated checks: banned-pattern scan, em dash scan, link and structure validation. |
-| `docs/` | Getting started, architecture, FAQ, troubleshooting, and the maintenance process. |
+| `examples/` | Complete example projects, each with its reference analysis, design decision record, art direction document, tokens, and QA record. |
+| `qa/` | The gate checklist, quality standards for visual, responsive, content, interaction, asset, and platform quality, the severity scoring rubric, and the test engines: visual regression, accessibility, responsive testing, performance, content quality, and the originality audit. |
+| `tools/` | Working tools: screenshot capture and a style extractor (Playwright), an asset optimizer (sharp, svgo), and a zero-dependency project validator. |
+| `scripts/` | Automated checks for this repository: banned-pattern scan, em dash scan, link and structure validation. |
+| `docs/` | Getting started, architecture, FAQ, troubleshooting, maintenance, the advanced workflow wiring, tool integrations, and the quality standards summary. |
 
 ## Quick start
 
 1. Read `core/design-philosophy.md` and `core/anti-ai-slop.md`. They are short and they govern everything else.
 2. Start a project with the intake form in `core/reference-intake.md`. Collect references, platform, pages, and brand facts.
-3. Analyze each reference with `core/reference-analysis.md`. Write down what to borrow and what to avoid.
-4. Pick a design direction and adapt the tokens in `design-system/tokens/`.
+3. Analyze each reference with `core/reference-analysis.md`, classify every observation as observed, inferred, or unknown with `intelligence/reference-intelligence/evidence-tracking.md`, and synthesize with `intelligence/design-synthesis/`.
+4. Produce and approve a creative direction brief with `intelligence/creative-direction/`, run the feasibility check in `intelligence/design-feasibility/`, then generate the project's tokens under `design-system/token-generation/`.
 5. Open the module for your platform in `platforms/` and follow its structure and checklist.
 6. Build pages from `templates/` and interactions from `patterns/`, guided by the playbook in `categories/`.
 7. Run the checks: `python3 scripts/check_all.py` from the repository root, then work through `qa/anti-slop-checklist.md` by hand.

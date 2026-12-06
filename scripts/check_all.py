@@ -19,8 +19,17 @@ Checks performed on Markdown and text files under the target:
    content. Standards documents that name the placeholders in
    order to ban them are exempt.
 4. Internal relative Markdown links that do not resolve to a file.
-5. Repository structure: required root files, and one module per
-   platform, each carrying a "Last verified" line.
+5. Repository structure: required root files, one module per
+   platform (each carrying a "Last verified" line), and the
+   required record set for every example project (brief, reference
+   analysis, decisions, design decision record, art direction,
+   tokens, QA record).
+
+Scope note: this script is the automated level of the validation
+levels table in core/anti-ai-slop.md. It verifies what a machine
+can count. Visual originality, brand identity, and content
+naturalness are human checks in qa/, and a PASS here must never be
+read as a design verdict.
 
 Exit code 0 means every check passed. Exit code 1 lists the failures.
 Zero dependencies; Python 3.9+.
@@ -69,8 +78,31 @@ REQUIRED_ROOT_FILES = [
     "core/reference-intake.md",
     "core/reference-analysis.md",
     "core/workflow.md",
+    "core/design-decisions.md",
+    "core/design-originality.md",
+    "core/creative-direction.md",
+    "core/project-memory.md",
     "qa/anti-slop-checklist.md",
+    "qa/scoring-rubric.md",
+    "intelligence/README.md",
+    "tools/README.md",
     "docs/maintenance.md",
+]
+
+EXAMPLE_PROJECTS = [
+    "forno-vivo-restaurant",
+    "ledgerline-saas",
+    "maison-arlet-fashion",
+]
+
+EXAMPLE_REQUIRED_FILES = [
+    "brief.md",
+    "reference-analysis.md",
+    "decisions.md",
+    "design-decisions.md",
+    "art-direction.md",
+    "tokens.css",
+    "qa-record.md",
 ]
 
 PLATFORMS = [
@@ -149,6 +181,11 @@ def check_structure(root: str, failures: list[str]) -> None:
         with open(module, encoding="utf-8") as handle:
             if "Last verified" not in handle.read():
                 failures.append(f"structure: platforms/{platform}/README.md lacks a Last verified line")
+    for project in EXAMPLE_PROJECTS:
+        for name in EXAMPLE_REQUIRED_FILES:
+            rel = f"examples/{project}/{name}"
+            if not os.path.isfile(os.path.join(root, rel)):
+                failures.append(f"structure: missing example file {rel}")
 
 
 def main(argv: list[str]) -> int:

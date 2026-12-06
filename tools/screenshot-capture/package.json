@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.49.0"},"description":"Full-page desktop and mobile screenshots for reference analysis and visual QA, part of the Human-Crafted Web Ecosystem.","engines":{"node":">=20"},"name":"hcwe-screenshot-capture","private":true,"scripts":{"capture":"node capture.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.49.0"},"description":"Extracts fonts, colors, headings, navigation, and images from a live page as the measured base of a design intelligence report.","engines":{"node":">=20"},"name":"hcwe-reference-analyzer","private":true,"scripts":{"extract":"node extract-style.mjs"},"type":"module","version":"1.0.0"}

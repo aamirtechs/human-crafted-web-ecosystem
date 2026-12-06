@@ -17,7 +17,10 @@ Phase 14 delivery includes the completed QA record in the handover package. No r
 | File | What it covers | Who or what runs it |
 | --- | --- | --- |
 | `scripts/check_all.py` | Banned phrases, em dashes in prose, lorem ipsum and placeholder text, missing required files per platform, broken internal references | The script, in Phase 12 (and worth running earlier, in Phase 11) |
-| `qa/anti-slop-checklist.md` | The gate itself: the five tests from `core/anti-ai-slop.md`, the visual, content, and structural failure modes as checkable items, and the scoring rubric | A human reviewer, Phase 12 |
+| `qa/anti-slop-checklist.md` | The gate itself: the ten tests from `core/anti-ai-slop.md`, the visual, content, and structural failure modes as checkable items | A human reviewer, Phase 12 |
+| `qa/scoring-rubric.md` | The canonical severity grading: Critical blocks delivery, Major is resolved before approval, Minor is documented and prioritized | The reviewer, on every finding |
+| `qa/visual-quality.md`, `qa/responsive-quality.md`, `qa/interaction-quality.md`, `qa/asset-quality.md`, `qa/platform-compliance.md` | The quality standards for composition and identity, responsive design, interaction and motion, images and licensing, and platform rules | A human reviewer, with the engines below as evidence |
+| `qa/visual-regression/`, `qa/accessibility/`, `qa/responsive-testing/`, `qa/performance/`, `qa/content-quality/`, `qa/originality/` | The test engines: screenshot regression and overflow detection, axe-core plus manual accessibility protocol, the width matrix, Lighthouse budgets, the natural-language gate run as QA, and the originality audit against references and project history | Tools plus a human reviewer, Phases 11 to 13 |
 | `qa/visual-checklist.md` | Hierarchy, typography, color, spacing, composition, imagery, and consistency with the reference analyses | A human reviewer, by looking |
 | `qa/content-checklist.md` | Headline specificity, banned phrases, voice consistency, proof and sourcing, rhythm | A human reviewer, by reading aloud |
 | `qa/technical-checklist.md` | Build, required files, links and interactions, responsive behavior, accessibility, SEO, performance budgets | Human plus platform tools; some items automated, marked in the file |
@@ -26,7 +29,7 @@ The automated checks catch what a machine can count. The human checklists catch 
 
 ## Rules that do not bend
 
-- **Identity failures block delivery.** A failed swap test, a failed source test on type, palette, or hero structure, or a filler homepage headline stops the project regardless of every other score. See the scoring rubric in `qa/anti-slop-checklist.md`.
+- **Identity failures block delivery.** A failed swap test, a failed source test on type, palette, or hero structure, or a filler homepage headline stops the project regardless of every other score. Severity and approval rules are in `qa/scoring-rubric.md`.
 - **Failures get fixed, not waived.** There is no "acceptable slop" column, no sign-off that converts a Fail into a Pass. Client approval of a failing design does not change its QA result; see `docs/faq.md` for how to handle that conversation.
 - **The reviewer is not the builder, where the team allows it.** The person who built the pages reads their own intentions into them. A second pair of eyes is the cheapest quality tool in this system. Solo practitioners: do the human checklists on a different day than the build, and do the read-aloud test literally aloud.
 
@@ -39,7 +42,7 @@ A complete record contains:
 - Project name, platform, reviewer name, and date.
 - The `scripts/check_all.py` result (pass, or the failures it reported).
 - Pass / Fail / N/A counts per checklist, with a note against every Fail and every N/A.
-- The five test results, stated individually.
+- The ten test results, stated individually.
 - The final verdict: Passed or Not passed.
 - For a project that failed and was fixed: the Phase 13 fix list and the re-run results, appended, not overwritten. The history is part of the record.
 

@@ -66,6 +66,48 @@ For each decorative element on each launch page, hide it (dev tools, a screensho
 - [ ] Every section that remains answers one visitor question. Sections answering none were cut, not decorated.
 - [ ] The removals made during this test are committed to the build, not just noted.
 
+## Test 6: The repetition test
+
+Compare the finished site against the identity records of the studio's previous projects (procedure in `qa/originality/`).
+
+- [ ] Hero composition differs from the last three comparable projects, or the decision record gives a reason specific to this brand.
+- [ ] No more than three of the nine identity fields match any single earlier project.
+- [ ] Page structure, section order, and visual rhythm are not a previous project's with new colors and a new logo.
+- [ ] Intentional consistency inside this brand's own family of pages is recorded as intentional, not counted as repetition.
+
+## Test 7: The mobile test
+
+Judge the mobile rendering as its own design (standard in `qa/responsive-quality.md`, protocol in `qa/responsive-testing/`).
+
+- [ ] The mobile lead element was chosen for the mobile visitor's task, not inherited from desktop by default.
+- [ ] At least one visible mobile-specific decision per primary page: a re-crop, a re-order, a restructured table, a mobile-only navigation behavior.
+- [ ] No horizontal overflow at any tested width. No meaningful truncation of headlines or instructions.
+- [ ] Touch targets meet the 44 px guidance, including icon buttons and table actions.
+
+## Test 8: The interaction test
+
+For every interaction and animation (standard in `qa/interaction-quality.md`):
+
+- [ ] It serves a user purpose: feedback, orientation, continuity, or explanation.
+- [ ] Its character fits the brand, and its motion values come from the project's motion tokens.
+- [ ] `prefers-reduced-motion` is honored with a designed reduced state.
+- [ ] It works on touch, gives feedback, and imposes no unnecessary delay on requested content.
+
+## Test 9: The accessibility test
+
+Protocol in `qa/accessibility/`. Target WCAG 2.2 AA.
+
+- [ ] Every essential task completes by keyboard alone, with visible focus throughout.
+- [ ] Contrast passes for body text, large text, and non-text essentials, including text over photography.
+- [ ] Forms are labeled, errors are announced in words near the control, and the screen-reader order matches the visual order.
+- [ ] Meaningful images carry descriptive alternatives; decorative images are marked decorative.
+
+## Test 10: The evidence test
+
+- [ ] Every statistic, award, testimonial, and capability claim traces to a source the client can produce.
+- [ ] Every image, illustration, icon set, and font has a register entry with a verified license; required attribution is present.
+- [ ] Reference observations used in decisions carry their evidence classification (observed, inferred, unknown); no decision rests on an unknown presented as a fact.
+
 ## Visual failure modes
 
 Answer each as a check on the finished pages, not the intentions.
@@ -101,7 +143,7 @@ Record results in the project QA record with: project name, platform, reviewer n
 What counts as a fail:
 
 - Any single item marked Fail.
-- Any of the five tests failed as a whole.
+- Any of the ten tests failed as a whole.
 - A N/A with no written reason counts as a Fail.
 - An automated check failure from `scripts/check_all.py` counts as a Fail until the underlying item is fixed. Editing the checker to pass is itself a Fail and must be noted in the project record if discovered.
 
@@ -110,4 +152,5 @@ Delivery rules:
 1. **Identity failures block delivery, full stop.** An identity failure is: a failed swap test, a failed source test on type pairing, palette, or hero structure, or a filler headline on the homepage. The project does not ship, does not get presented as finished, and does not get waived by client approval or deadline pressure. Fix in Phase 13 and re-run this checklist.
 2. **All other Fails block delivery too, but they fix faster.** Usability, content, and polish failures go to Phase 13 in that priority order, per `core/workflow.md`. Re-run only the failed items, plus the swap test on any page whose layout changed.
 3. **There is no partial pass.** The record reads Passed or Not passed. "Passed with exceptions" is Not passed.
+4. **Findings are graded.** Every failure found here is graded Critical, Major, or Minor under `qa/scoring-rubric.md`, which governs what blocks delivery, what waits for approval, and what is documented and prioritized. The grading never converts a failed gate test into a pass.
 4. The completed record ships with the project in Phase 14, next to the decision log. If it is not in the delivery package, the delivery is incomplete.

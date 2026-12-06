@@ -1,0 +1,1 @@
+{"dependencies":{"sharp":"^0.33.5","svgo":"^3.3.2"},"description":"Converts raster images to WebP and AVIF and optimizes SVG files, following the asset policy in intelligence/asset-intelligence.","engines":{"node":">=20"},"name":"hcwe-asset-optimizer","private":true,"scripts":{"optimize":"node optimize.mjs"},"type":"module","version":"1.0.0"}
