@@ -116,7 +116,7 @@ The formal gate, now with the visual QA engine:
 2. Capture the finished pages with screenshot-capture and run the [visual regression](../../qa/visual-regression/README.md) comparison against the Phase 9 captures and, for redesigns, the pre-build captures. Differences are listed as facts; a reviewer marks each as intended or a defect.
 3. Run the content quality pass in [qa/content-quality](../../qa/content-quality/README.md), including a second run of the natural language quality gate on the final placed copy.
 4. Run the originality comparison in [qa/originality](../../qa/originality/README.md): the project's identity record is compared field by field against recent identity records in project memory. Repeated hero compositions, repeated type personalities, or a repeated layout personality across consecutive projects are findings that need a decision log justification or a design change.
-5. Complete the human checklists and the five tests, as the base workflow requires.
+5. Complete the human checklists and the ten tests, as the base workflow requires, grading every finding Critical, Major, or Minor.
 
 Artifacts added: a visual QA report (captures, differences, verdicts) and an originality comparison note, both filed in the QA record.
 

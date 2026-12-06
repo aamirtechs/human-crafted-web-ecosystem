@@ -28,7 +28,7 @@ Reported, but they do not change the exit code:
 
 ## What it deliberately does not check
 
-- Whether the design is any good. That is the five tests and the human checklists in `qa/`.
+- Whether the design is any good. That is the ten tests and the human checklists in `qa/`.
 - Whether external links work. That needs the network and a policy about redirects and bot blocking; it is a manual Phase 12 step.
 - Contrast, keyboard paths, and focus order. Those need a rendered page and belong to [qa/accessibility](../../qa/accessibility/README.md) with axe-core and manual testing.
 - Performance scores. See [qa/performance](../../qa/performance/README.md) and Lighthouse in [docs/integrations](../../docs/integrations/README.md).

@@ -2,6 +2,14 @@
 
 All notable changes to this repository are documented here. The format follows Keep a Changelog, and the project follows semantic versioning.
 
+## [1.1.1] - 2026-12-06
+
+### Changed
+
+- `core/workflow.md` strengthened without changing the fourteen phases: Phase 1 exit now specifies the minimum brand intake contents with known facts separated from unknowns; Phase 3 exit requires evidence classifications on observations; Phase 4 is an approval gate (no tokens or implementation before client approval, with a recorded rejection loop); Phase 5 defines the minimum token set and requires validation before components; Phase 6 adds the feasibility check against the approved direction, with adaptations approved before building, replacing the claim that every platform can carry every direction; Phase 8 requires a page inventory with page-level acceptance criteria; Phase 9 requires visual validation with screenshot evidence across desktop, tablet, and mobile as separate targets; Phase 12 runs all ten anti-slop tests with Critical, Major, and Minor grading and automated results kept separate from human review; Phase 13 requires revalidation of affected pages.
+- Six approval gates defined (after Phases 1, 3, 4, 6, 10, and 13), each a recorded decision by a named approver.
+- Stale five-test references in templates and docs updated to the ten-test standard.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

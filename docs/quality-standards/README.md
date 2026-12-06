@@ -16,7 +16,7 @@ Every finding in every QA record is one of two kinds, and the record keeps them 
 
 **Subjective review findings** are judgments a named reviewer makes by looking and reading:
 
-- The five tests in `core/anti-ai-slop.md`, run through `qa/anti-slop-checklist.md`: squint, swap, source, read-aloud, removal.
+- The ten tests in `core/anti-ai-slop.md`, run through `qa/anti-slop-checklist.md`: squint, swap, source, read-aloud, removal, repetition, mobile, interaction, accessibility, evidence.
 - Hierarchy, composition, and imagery judgments in `qa/visual-checklist.md`.
 - Voice, rhythm, and specificity judgments in `qa/content-checklist.md` and the natural language quality gate in [intelligence/content-intelligence](../../intelligence/content-intelligence/README.md).
 - Whether a screenshot difference is an improvement, a regression, or neutral.
