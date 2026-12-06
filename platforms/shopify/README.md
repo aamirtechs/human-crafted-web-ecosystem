@@ -47,7 +47,7 @@ my-theme/
 │   ├── header-group.json
 │   ├── footer-group.json
 │   └── main-product.liquid
-├── snippets/            Reusable Liquid partials, rendered with {% render %}.
+├── snippets/            Reusable Liquid partials, rendered with the render tag.
 └── templates/           One template per page type, JSON in modern themes.
     ├── index.json
     ├── product.json
@@ -100,7 +100,7 @@ For the Theme Store, additionally:
 - Give every section a `presets` entry so merchants can add it from the editor with sensible starting content.
 - Use dynamic sources (metafields and metaobjects bound to settings) instead of hard-coding product data into sections.
 - Write setting labels the way Shopify requires for the Store anyway: sentence case, American English, plain words a merchant uses ("Button label", not "CTA label"), declarative statements, no ampersands.
-- Prefer `{% render %}` with passed parameters over global variables in snippets; rendered snippets cannot see the calling template's variables unless you pass them.
+- Prefer the render tag with passed parameters over global variables in snippets; rendered snippets cannot see the calling template's variables unless you pass them.
 
 ### Optional
 
@@ -116,9 +116,9 @@ A page is assembled in layers, outside in:
 1. **Layout** (`theme.liquid`): the HTML shell, head, and the header and footer section groups. Every page renders through it.
 2. **Template** (JSON): an ordered list of sections and their setting values for one page type. It holds no markup.
 3. **Section groups** (JSON in `sections/`): containers the layout renders, holding the header and footer sections merchants can rearrange.
-4. **Sections** (Liquid with a `{% schema %}`): reusable modules with their own settings and blocks. This is the unit merchants compose with.
+4. **Sections** (Liquid with an embedded schema block): reusable modules with their own settings and blocks. This is the unit merchants compose with.
 5. **Blocks**: smaller units inside sections, added, removed, and reordered by merchants. Theme blocks in `blocks/` can nest inside sections and inside each other.
-6. **Snippets**: developer-only partials, invisible in the editor, rendered with `{% render %}`.
+6. **Snippets**: developer-only partials, invisible in the editor, rendered with the render tag.
 
 The design consequence: you are not designing pages, you are designing a kit of sections with well-chosen settings, plus good default templates assembled from them. A section whose content can only be changed in code is a failed section. Decide for every element whether it is a setting, a block, or fixed, and write the reason in the decision log.
 
@@ -135,7 +135,7 @@ Merchants manage products, collections, pages, blogs, menus, and files in the Sh
 
 - **Settings**: theme-level in `config/settings_schema.json`, section-level in each schema. Values live in `settings_data.json` and section JSON.
 - **Metafields and metaobjects**: custom data on products, collections, and other resources, bound to settings as dynamic sources so editors fill fields instead of editing code.
-- **Locales**: every merchant-facing string in a section should be translatable through the locale files and the `{{ 'key' | t }}` filter.
+- **Locales**: every merchant-facing string in a section should be translatable through the locale files and the t translation filter.
 - **Markets and languages**: country and language selectors are part of the theme's job, not the merchant's problem.
 
 Rule for this repository: if a merchant needs to change it weekly, it is a setting, a block, or a metafield. Never a Liquid constant.
